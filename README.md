@@ -1,44 +1,64 @@
-# Hatem ZAYENI 🇹🇳🇫🇷 
-### Docteur en Mathématiques Appliquées | Chercheur Postdoctoral à l'Institut Pprime
+# Hatem Zayeni 🇹🇳🇫🇷
 
-👋 Bienvenue sur mon profil ! Je suis chercheur en **mathématiques appliquées** et **calcul scientifique**, spécialisé dans la résolution de **problèmes inverses** et l'**assimilation de données**. 
+**Docteur en mathématiques appliquées · Postdoctorant à l'Institut Pprime (Université de Poitiers)**
 
-Actuellement en postdoctorat à l'**Université de Poitiers (Institut Pprime)**, je travaille sur le projet ANR **InvABio**, où je développe des méthodes inverses pour identifier des paramètres biomécaniques liés à l'invasion tumorale (glioblastome).
+[Site web](https://hatem1264.github.io/website/) · [Google Scholar](https://scholar.google.com/citations?user=fLQWpKAAAAAJ) · [ORCID](https://orcid.org/0000-0002-5217-9618) · [ResearchGate](https://www.researchgate.net/profile/Hatem-Zayeni) · [LinkedIn](https://www.linkedin.com/in/zayeni-hatem-51ab61101/) · [Courriel](mailto:hatem.zayeni@univ-poitiers.fr)
 
----
+Je développe des méthodes numériques pour les **problèmes inverses** et l'**assimilation de données** : reconstruire ce qu'on ne peut pas mesurer directement à partir de données partielles et bruitées, en mécanique des fluides comme en biomécanique.
 
-### 🔬 Thèmes de Recherche
-* **Problèmes Inverses :** Complétion de données de Cauchy, identification de sources et de paramètres.
-* **Régularisation :** Développement de la méthode de régularisation évanescente (**FRM**).
-* **Modélisation Numérique :** Équations de Stokes (stationnaires et non stationnaires), élasticité linéaire, imagerie biomédicale.
-* **Calcul Scientifique :** Optimisation (Levenberg-Marquardt), Méthode des Éléments Finis (FEM) et Méthode des Solutions Fondamentales (MFS).
+Je travaille actuellement sur le projet **ANR InvABio**, qui étudie comment les cellules de glioblastome, une tumeur cérébrale, envahissent leur environnement. J'y développe des méthodes inverses pour identifier les forces et les déplacements à l'interface entre la cellule et la matrice extracellulaire.
 
----
+<details>
+<summary>🇬🇧 <b>In English</b></summary>
+<br>
 
-### 🛠️ Toolbox Informatique
-* **Langages :** `Python`, `C/C++`, `MATLAB`, `R`
-* **Calcul Scientifique :** `FreeFEM`, `FEniCS`, `GetFEM`, `Firedrake`, `hIPPYlib`
-* **IA & Data Science :** `PyTorch`, `TensorFlow`, `Scikit-Learn`, `Keras`
-* **Visualisation & Maillage :** `ParaView`, `Gnuplot`, `Gmsh`, `meshio`
-* **Outils :** `Linux`, `Git/GitHub`, `LaTeX`
+I am a postdoctoral researcher in applied mathematics at Institut Pprime (University of Poitiers, France). I develop numerical methods for **inverse problems** and **data assimilation**: reconstructing what cannot be measured directly from partial, noisy data, in fluid mechanics and biomechanics.
 
----
+I currently work on the **ANR InvABio** project, which studies how glioblastoma cells invade their environment. See the [English version of my website](https://hatem1264.github.io/website/en/) for my research, publications and teaching.
 
-### 🚀 Projets en cours (Développement Open-Source)
-* **[FRM-MFS](https://github.com/hatem1264/FRM-MFS)** (90%) : Package Python pour la résolution d'EDP (directes/inverses) via la méthode des solutions fondamentales.
-* **FRM-FEM** (50%) : Bibliothèque dédiée aux problèmes inverses par la méthode des éléments finis.
+</details>
 
----
+## 🔬 Recherche
 
-### 📚 Publications Récentes
-1.  *Fading regularization method for the stationary Stokes data assimilation problem* (CMAME, 2024).
-2.  *Fading regularization MFS algorithm for the Cauchy problem...* (Numerical Algorithms, 2023).
-3.  *Levenberg-Marquardt method for identifying Young's modulus...* (Electronic Research Archive, 2022).
+- **Problèmes inverses** : complétion de données de Cauchy, identification de sources et de paramètres
+- **Régularisation** : méthode de régularisation évanescente (FRM), étendue aux équations de Stokes pendant ma thèse
+- **Modélisation** : équations de Stokes stationnaires et non stationnaires, élasticité linéaire, imagerie biomédicale
+- **Calcul scientifique** : éléments finis (FEM), solutions fondamentales (MFS), Galerkin discontinu, optimisation (Levenberg-Marquardt)
 
----
+![Courbes de la solution reconstruite sur le bord d'un domaine : au fil des itérations, la reconstruction rejoint la solution exacte sur la partie inaccessible du bord](assets/regularisation-evanescente.jpg)
 
-### 📫 Me contacter
-* **Website:** [hatem1264.github.io/website/](https://hatem1264.github.io/website/)
-* **LinkedIn:** [LinkedIn Profile](https://www.linkedin.com/in/hatem-zayeni/)
-* **Google Scholar:** [Hatem Zayeni](https://scholar.google.fr/citations?user=your_id)
-* **Email:** hatem.zayeni@univ-poitiers.fr
+*Régularisation évanescente : à partir de mesures bruitées sur la partie accessible du bord, les itérations retrouvent la solution sur la partie inaccessible.*
+
+## 📚 Publications
+
+1. **An alternating source-informed reciprocity gap fading-regularization MFS algorithm for inverse point-source identification in the Stokes Cauchy problem**<br>
+   H. Zayeni, A. Ben Abda, F. Delvare. *Engineering Analysis with Boundary Elements*, 2026. [Lire l'article](https://doi.org/10.1016/j.enganabound.2026.107176)
+2. **Qualitative imaging of orthotropic elastic plates by first-iteration adjoint sensitivity maps: a reflection–transmission residual-wave interaction indicator**<br>
+   H. Hafidi Alaoui, H. Zayeni. *Wave Motion*, 2026. [Lire l'article](https://doi.org/10.1016/j.wavemoti.2026.103863)
+3. **Mixed hp-version discontinuous Galerkin method for the second order curl-curl operator**<br>
+   S. Sayari, H. Zayeni. *Palestine Journal of Mathematics*, 2026. [Lire l'article](https://pjm.ppu.edu/paper/2673-mixed-hp-version-discontinuous-galerkin-method-second-order-curl-curl-operator)
+4. **Fading regularization method for the stationary Stokes data assimilation problem**<br>
+   H. Zayeni, A. Ben Abda, F. Delvare. *Computer Methods in Applied Mechanics and Engineering*, 2025. [Lire l'article](https://doi.org/10.1016/j.cma.2024.117450)
+5. **Fading regularization MFS algorithm for the Cauchy problem associated with the two-dimensional Stokes equations**<br>
+   H. Zayeni, A. Ben Abda, F. Delvare, F. Khayat. *Numerical Algorithms*, 2023. [Lire l'article](https://doi.org/10.1007/s11075-023-01543-8)
+6. **Levenberg-Marquardt method for identifying Young's modulus of the elasticity imaging inverse problem**<br>
+   T. Abdelhamid, F. Khayat, H. Zayeni, R. Chen. *Electronic Research Archive*, 2022. [Lire l'article](https://doi.org/10.3934/era.2022079)
+
+Actes de conférence, travaux en cours et thèse : [liste complète sur mon site](https://hatem1264.github.io/website/publications.html) · [thèse sur HAL](https://hal.science/tel-05561459v1)
+
+## 🚀 Codes en développement
+
+| Projet | Description | Avancement |
+| :-- | :-- | :-- |
+| **FRM-MFS** | Package Python pour résoudre des EDP (problèmes directs et inverses) par la méthode des solutions fondamentales | 90 % |
+| **FRM-FEM** | Package Python pour résoudre des EDP (problèmes directs et inverses) par la méthode des éléments finis | 50 % |
+
+## 🛠️ Outils
+
+| | |
+| :-- | :-- |
+| **Langages** | Python, C/C++, MATLAB, R |
+| **Calcul scientifique** | FreeFEM, FEniCS, GetFEM, Firedrake, hIPPYlib |
+| **Maillage et visualisation** | Gmsh, meshio, ParaView, Gnuplot |
+| **IA et science des données** | PyTorch, TensorFlow, Scikit-Learn, Keras |
+| **Environnement** | Linux, Git, GitHub, LaTeX |
