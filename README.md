@@ -55,10 +55,8 @@ Actes de conférence, travaux en cours et thèse : [liste complète sur mon site
 
 ## 🛠️ Outils
 
-| | |
-| :-- | :-- |
-| **Langages** | Python, C/C++, MATLAB, R |
-| **Calcul scientifique** | FreeFEM, FEniCS, GetFEM, Firedrake, hIPPYlib |
-| **Maillage et visualisation** | Gmsh, meshio, ParaView, Gnuplot |
-| **IA et science des données** | PyTorch, TensorFlow, Scikit-Learn, Keras |
-| **Environnement** | Linux, Git, GitHub, LaTeX |
+- **Langages** : Python, C/C++, MATLAB, R
+- **Calcul scientifique** : FreeFEM, FEniCS, GetFEM, Firedrake, hIPPYlib
+- **Maillage et visualisation** : Gmsh, meshio, ParaView, Gnuplot
+- **IA et science des données** : PyTorch, TensorFlow, Scikit-Learn, Keras
+- **Environnement** : Linux, Git, GitHub, LaTeX
